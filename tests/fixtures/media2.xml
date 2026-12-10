@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Autre média</title>
+<item><title>Europol operation dismantles major ransomware botnet in Europe</title><link>https://autre.example.fr/europol/</link><pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate><description>Same story, other article.</description></item>
+<item><title>Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol de données</title><link>https://autre.example.fr/nestle/</link><pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate><description>Revendication.</description></item>
+<item><title>Multiples vulnérabilités dans Mozilla Firefox</title><link>https://autre.example.fr/firefox/</link><pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate><description>x</description></item>
+<item><title>Multiples vulnérabilités dans MongoDB</title><link>https://autre.example.fr/mongo/</link><pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate><description>x</description></item>
+</channel></rss>

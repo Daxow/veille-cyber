@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <script>if (/^((?!chrome|chromium|crios|fxios|android).)*safari/i.test(navigator.userAgent)) document.documentElement.classList.add("safari");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veille Cyber</title>
+  <meta name="description" content="Veille personnelle cybersécurité et intelligence artificielle, sources françaises et anglaises vérifiées">
+  <meta name="theme-color" content="#0e0e0f">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg?v=79" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=79">
+</head>
+<body>
+  <div class="app">
+    <aside class="side" id="side">
+      <div class="side-top">
+      <div class="brand">
+        <svg class="logo" viewBox="7.5 7 49 49" aria-hidden="true"><path d="M41.25 48.62C38.59 50.90 35.45 52.71 32.00 54.00C21.60 50.10 14.00 41.50 14.00 29.50V16L32 9 50 16V29.5C50.00 35.12 48.33 40.00 45.49 43.99L37.22 35.72A7 7 0 1 1 39.19 29.76" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10"/></svg>
+        <strong class="brand-name">Veille informatique</strong>
+      </div>
+      <div class="switch" role="tablist" aria-label="Choisir la veille">
+        <button data-domain="cyber" role="tab">Cyber</button>
+        <button data-domain="ia" role="tab">IA</button>
+      </div>
+
+      <nav class="group" id="views" aria-label="Vues">
+        <button data-view="une"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h10A1.5 1.5 0 0 1 17 5.5V19a1 1 0 0 0 2 0V9h.5A1.5 1.5 0 0 1 21 10.5V18a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M8 8h5M8 12h5M8 16h5"/></svg>À la une</button>
+        <button data-view="tout"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01" stroke-width="2.6"/></svg>Tout le fil</button>
+        <button data-view="favoris"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Favoris <span class="n" id="favCount"></span></button>
+      </nav>
+
+      </div>
+      <div class="side-scroll">
+      <nav class="group" id="cats" aria-label="Catégories"><h2 class="sk-h"><span class="sk" style="width:96px;height:13px"></span></h2><div class="sk-row"><span class="sk" style="width:52%;height:11px"></span></div><div class="sk-row"><span class="sk" style="width:54%;height:11px"></span></div><div class="sk-row"><span class="sk" style="width:48%;height:11px"></span></div><div class="sk-row"><span class="sk" style="width:68%;height:11px"></span></div><div class="sk-row"><span class="sk" style="width:57%;height:11px"></span></div><div class="sk-row"><span class="sk" style="width:60%;height:11px"></span></div><div class="sk-row"><span class="sk" style="width:49%;height:11px"></span></div><div class="sk-row"><span class="sk" style="width:47%;height:11px"></span></div></nav>
+
+      <details class="group filters" id="filtersBox">
+        <summary><span class="sum"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Filtres</span> <span class="on" id="filtersOn"></span></summary>
+        <div class="inner">
+        <div class="field"><span class="flabel">Période</span>
+          <select id="period" class="sr">
+            <option value="1">24 h</option><option value="3">3 j</option><option value="7" selected>7 j</option><option value="30">30 j</option>
+          </select></div>
+        <div class="field"><span class="flabel">Importance</span>
+          <select id="sev" class="sr">
+            <option value="0">Toutes</option><option value="1">Majeures</option><option value="3">Critiques</option>
+          </select></div>
+        <div class="field"><span class="flabel">Langue</span>
+          <select id="lang" class="sr">
+            <option value="">FR + EN</option><option value="fr">FR</option><option value="en">EN</option>
+          </select></div>
+        <label class="toggle"><span>Sources sûres</span><input type="checkbox" id="trusted"></label>
+        <label class="toggle"><span>Masquer les lus</span><input type="checkbox" id="hideRead"></label>
+        <div class="factions">
+          <button id="reset" class="chip"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Réinitialiser</button>
+        </div>
+        </div>
+      </details>
+      </div>
+      <nav class="group side-foot" aria-label="Sources">
+        <button id="sourcesBtn" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1.2"/></svg>Sources <span class="n" id="srcCount"><span class="sk" style="width:18px;height:10px"></span></span></button>
+      </nav>
+    </aside>
+
+    <div class="page">
+      <header class="bar">
+        <button class="menu" id="menuBtn" aria-label="Menu">☰</button>
+        <div class="switch mswitch" role="tablist" aria-label="Choisir la veille">
+          <button data-domain="cyber" role="tab">Cyber</button>
+          <button data-domain="ia" role="tab">IA</button>
+        </div>
+        <div class="search">
+          <input id="q" type="search" placeholder="Rechercher un produit, une CVE, un groupe…" autocomplete="off" enterkeyhint="search">
+          <button id="qGo" class="qgo" type="button" aria-label="Rechercher"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+        </div>
+        <div class="bgpick" aria-label="Fond d'écran"><button id="bgPrev" class="bgnav" type="button" aria-label="Fond précédent"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg></button><button id="bgNext" class="bgnav" type="button" aria-label="Fond suivant"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button></div>
+        <button id="markAll" class="ghost">Tout marquer lu</button>
+      </header>
+
+      <section class="overview">
+        <div class="headline">
+          <p class="clockline"><span class="clock" id="clock" aria-label="Heure actuelle"></span><span class="updated" id="updated"><span class="sk" style="width:120px;height:11px"></span></span></p>
+          <h1 id="today">Aujourd'hui</h1>
+          <p id="summaryLine" class="lead"><span class="sk" style="width:92%;height:12px"></span><span class="sk" style="width:60%;height:12px;margin-top:8px"></span></p>
+        </div>
+        <div class="kpis" id="kpis"><div class="kpi sk-kpi"><span class="sk" style="width:54px;height:30px"></span><span class="sk" style="width:70%;height:11px"></span><span class="sk" style="width:45%;height:10px"></span></div><div class="kpi sk-kpi"><span class="sk" style="width:54px;height:30px"></span><span class="sk" style="width:70%;height:11px"></span><span class="sk" style="width:45%;height:10px"></span></div><div class="kpi sk-kpi"><span class="sk" style="width:54px;height:30px"></span><span class="sk" style="width:70%;height:11px"></span><span class="sk" style="width:45%;height:10px"></span></div><div class="kpi sk-kpi"><span class="sk" style="width:54px;height:30px"></span><span class="sk" style="width:70%;height:11px"></span><span class="sk" style="width:45%;height:10px"></span></div></div>
+        <div class="dist" id="dist"><h3>Répartition sur 24 heures</h3><div class="drow sk-drow"><span class="sk" style="width:64px;height:10px"></span><span class="track"></span><span class="sk" style="width:100%;height:10px"></span></div><div class="drow sk-drow"><span class="sk" style="width:61px;height:10px"></span><span class="track"></span><span class="sk" style="width:100%;height:10px"></span></div><div class="drow sk-drow"><span class="sk" style="width:85px;height:10px"></span><span class="track"></span><span class="sk" style="width:100%;height:10px"></span></div><div class="drow sk-drow"><span class="sk" style="width:95px;height:10px"></span><span class="track"></span><span class="sk" style="width:100%;height:10px"></span></div><div class="drow sk-drow"><span class="sk" style="width:78px;height:10px"></span><span class="track"></span><span class="sk" style="width:100%;height:10px"></span></div><div class="drow sk-drow"><span class="sk" style="width:63px;height:10px"></span><span class="track"></span><span class="sk" style="width:100%;height:10px"></span></div><div class="drow sk-drow"><span class="sk" style="width:74px;height:10px"></span><span class="track"></span><span class="sk" style="width:100%;height:10px"></span></div></div>
+      </section>
+
+      <nav class="mcats" id="mcats" aria-label="Catégories"></nav>
+
+      <div class="cols">
+        <main class="feed">
+          <div class="listhead">
+            <h2 id="listTitle">À la une</h2>
+            <span id="listCount" class="muted"><span class="sk" style="width:90px;height:11px"></span></span>
+          </div>
+          <div id="list" aria-live="polite" aria-busy="true"><div class="item sk-item"><span class="sk" style="width:78%;height:13px"></span><span class="sk" style="width:47%;height:10px;margin-top:9px"></span></div><div class="item sk-item"><span class="sk" style="width:73%;height:13px"></span><span class="sk" style="width:38%;height:10px;margin-top:9px"></span></div><div class="item sk-item"><span class="sk" style="width:86%;height:13px"></span><span class="sk" style="width:35%;height:10px;margin-top:9px"></span></div><div class="item sk-item"><span class="sk" style="width:88%;height:13px"></span><span class="sk" style="width:33%;height:10px;margin-top:9px"></span></div><div class="item sk-item"><span class="sk" style="width:70%;height:13px"></span><span class="sk" style="width:36%;height:10px;margin-top:9px"></span></div><div class="item sk-item"><span class="sk" style="width:92%;height:13px"></span><span class="sk" style="width:30%;height:10px;margin-top:9px"></span></div><div class="item sk-item"><span class="sk" style="width:88%;height:13px"></span><span class="sk" style="width:38%;height:10px;margin-top:9px"></span></div><div class="item sk-item"><span class="sk" style="width:87%;height:13px"></span><span class="sk" style="width:38%;height:10px;margin-top:9px"></span></div><div class="item sk-item"><span class="sk" style="width:68%;height:13px"></span><span class="sk" style="width:35%;height:10px;margin-top:9px"></span></div><div class="item sk-item"><span class="sk" style="width:71%;height:13px"></span><span class="sk" style="width:39%;height:10px;margin-top:9px"></span></div></div>
+          <nav class="pager" id="pager" aria-label="Pages" hidden></nav>
+        </main>
+
+        <aside class="rail">
+          <section class="panel" id="brief"><h3>Activité sur 7 jours <span class="sk" style="width:84px;height:11px"></span></h3><div class="spark"><div class="day"><div class="col"><span class="sk" style="width:100%;height:52%;border-radius:5px"></span></div><small><span class="sk" style="width:9px;height:9px"></span></small></div><div class="day"><div class="col"><span class="sk" style="width:100%;height:70%;border-radius:5px"></span></div><small><span class="sk" style="width:9px;height:9px"></span></small></div><div class="day"><div class="col"><span class="sk" style="width:100%;height:44%;border-radius:5px"></span></div><small><span class="sk" style="width:9px;height:9px"></span></small></div><div class="day"><div class="col"><span class="sk" style="width:100%;height:86%;border-radius:5px"></span></div><small><span class="sk" style="width:9px;height:9px"></span></small></div><div class="day"><div class="col"><span class="sk" style="width:100%;height:60%;border-radius:5px"></span></div><small><span class="sk" style="width:9px;height:9px"></span></small></div><div class="day"><div class="col"><span class="sk" style="width:100%;height:74%;border-radius:5px"></span></div><small><span class="sk" style="width:9px;height:9px"></span></small></div><div class="day"><div class="col"><span class="sk" style="width:100%;height:38%;border-radius:5px"></span></div><small><span class="sk" style="width:9px;height:9px"></span></small></div></div><p class="legend"><span class="sk" style="width:120px;height:10px"></span></p></section>
+          <section class="panel" id="kev"><h3><span class="sk" style="width:140px;height:12px"></span></h3><div class="ranks"><div class="rank sk-rank"><span class="sk" style="width:90%;height:10px"></span><span class="rbar"></span><span class="sk" style="width:100%;height:10px"></span></div><div class="rank sk-rank"><span class="sk" style="width:73%;height:10px"></span><span class="rbar"></span><span class="sk" style="width:100%;height:10px"></span></div><div class="rank sk-rank"><span class="sk" style="width:55%;height:10px"></span><span class="rbar"></span><span class="sk" style="width:100%;height:10px"></span></div><div class="rank sk-rank"><span class="sk" style="width:88%;height:10px"></span><span class="rbar"></span><span class="sk" style="width:100%;height:10px"></span></div><div class="rank sk-rank"><span class="sk" style="width:71%;height:10px"></span><span class="rbar"></span><span class="sk" style="width:100%;height:10px"></span></div><div class="rank sk-rank"><span class="sk" style="width:74%;height:10px"></span><span class="rbar"></span><span class="sk" style="width:100%;height:10px"></span></div></div></section>
+        </aside>
+      </div>
+    </div>
+  </div>
+  <div class="scrim" id="scrim"></div>
+
+  <dialog id="sourcesDlg">
+    <form method="dialog"><button class="close" aria-label="Fermer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></form>
+    <h2 tabindex="-1" autofocus>État des sources</h2>
+    <p class="muted">Fiabilité de base : 4 pour une source officielle, 3 pour un média spécialisé ou une équipe de recherche, 2 pour un média généraliste filtré. Une actualité gagne un point si plusieurs sources la recoupent, et un autre si une source officielle ou le catalogue CISA des failles exploitées la confirme.</p>
+    <div id="sourcesList" class="scroll"></div>
+  </dialog>
+
+  <script src="app.js?v=79"></script>
+  <script src="lg.js?v=79"></script>
+</body>
+</html>

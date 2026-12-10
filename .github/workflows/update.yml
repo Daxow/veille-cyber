@@ -1,0 +1,122 @@
+name: Collecte et publication
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # toutes les heures (GitHub peut décaler de quelques minutes)
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write   # réécrire l'historique en un seul commit
+  pages: write
+  id-token: write
+  actions: write    # garder la planification active, supprimer les anciennes exécutions
+  deployments: write  # supprimer les anciens déploiements
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy_try.outputs.page_url || steps.deploy_retry.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Tests
+        run: python -m pytest -q tests
+
+      - name: Récupérer l'historique (depuis le site publié)
+        run: |
+          mkdir -p data
+          url="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/data/items.json"
+          curl -fsSL --retry 3 "$url" -o data/items.json && python -c "import json;json.load(open('data/items.json'))" \
+            || { echo "Pas d'historique disponible, on repart de zéro"; rm -f data/items.json; }
+
+      - name: Collecter les actualités
+        env:
+          CLASSIFY_REPORT: "1"
+        run: python collector/collect.py --data data
+
+      - name: Alertes push (si NTFY_TOPIC est configuré)
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python collector/notify.py data/items.json
+        continue-on-error: true
+
+      - name: Construire le site
+        run: |
+          mkdir -p _site/data
+          cp -r site/* _site/
+          python collector/bg_list.py _site/bg
+          cp data/*.json _site/data/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: deploy_try
+        uses: actions/deploy-pages@v4
+        continue-on-error: true   # l'artefact met parfois quelques secondes à être visible
+      - name: Attendre avant de réessayer
+        if: steps.deploy_try.outcome == 'failure'
+        run: sleep 30
+      - id: deploy_retry
+        if: steps.deploy_try.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+      - name: Garder la collecte planifiée active
+        if: always() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/update.yml/enable" || true
+
+      - name: Garder un seul commit dans le dépôt
+        if: always() && github.event_name == 'push'
+        continue-on-error: true
+        run: |
+          if [ "$(git rev-list --count HEAD)" -gt 1 ] || [ "$(git rev-parse --is-shallow-repository)" = true ]; then
+            git fetch -q --unshallow origin main 2>/dev/null || true
+            [ "$(git rev-list --count HEAD)" -gt 1 ] || exit 0
+            msg="$(git log -1 --format=%B)"
+            git checkout -q --orphan squashed
+            git -c user.name="$(git log -1 --format=%an main)" -c user.email="$(git log -1 --format=%ae main)" commit -qm "$msg"
+            git push -f --force-with-lease=main:${{ github.sha }} origin HEAD:main
+          fi
+
+      - name: Nettoyer l'historique des déploiements et des exécutions
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          # déploiements : on garde le plus récent, les autres sont désactivés puis supprimés
+          latest=$(gh api "repos/$REPO/deployments?per_page=1" --jq '.[0].id // empty')
+          for pass in 1 2 3 4 5 6 7 8 9 10; do
+            ids=$(gh api "repos/$REPO/deployments?per_page=100" --jq ".[] | select(.id != ${latest:-0}) | .id")
+            [ -z "$ids" ] && break
+            for id in $ids; do
+              gh api -X POST "repos/$REPO/deployments/$id/statuses" -f state=inactive >/dev/null || true
+              gh api -X DELETE "repos/$REPO/deployments/$id" >/dev/null || true
+            done
+          done
+          # exécutions du workflow : on ne garde que celle en cours
+          for pass in 1 2 3 4 5 6 7 8 9 10; do
+            ids=$(gh api "repos/$REPO/actions/runs?per_page=100" --jq ".workflow_runs[] | select(.id != ${{ github.run_id }} and .status == \"completed\") | .id")
+            [ -z "$ids" ] && break
+            for id in $ids; do gh api -X DELETE "repos/$REPO/actions/runs/$id" >/dev/null || true; done
+          done

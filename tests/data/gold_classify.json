@@ -1,0 +1,1517 @@
+{
+"cyber": [
+{
+"source": "Cisco Talos",
+"title": "The Good Chocolate",
+"summary": "Who can resist skipping straight to the \"Good Chocolate\" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding",
+"ok": [
+"autres"
+]
+},
+{
+"source": "Dark Reading",
+"title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+"summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "CERT Santé (ANS)",
+"title": "NextGen Healthcare - CVE-2026-128050",
+"summary": "Il s'agit d'une vulnérabilité d' utilisation d'identifiants par défaut dans Mirth Connect , Open Integration Engine et BridgeLink . Mirth Connect est un moteur ",
+"ok": [
+"failles"
+]
+},
+{
+"source": "Korben",
+"title": "Le foot pirate prive les Belges du DNS 1.1.1.1",
+"summary": "Le 2 janvier, Cloudflare coupe 1.1.1.1 en Belgique plutôt que de filtrer le foot pirate pour DAZN. Voici comment savoir si vous êtes touché et quoi faire avant.",
+"ok": [
+"autres",
+"reglementation"
+]
+},
+{
+"source": "Help Net Security",
+"title": "Product showcase: Tenzir gives analysts and AI agents clean, complete security data",
+"summary": "Security data is scattered. Logs arrive in dozens of formats across SIEMs, data lakes, EDR consoles, and cold archives, split between tools charging by the giga",
+"ok": [
+"marche",
+"recherche"
+]
+},
+{
+"source": "CERT Santé (ANS)",
+"title": "Splunk - CVE-2026-76535",
+"summary": "Il s’agit d’une vulnérabilité dans l’ API REST RapidDiag de Splunk Enterprise. Splunk Enterprise est une plateforme d’indexation, de recherche et d’analyse de d",
+"ok": [
+"failles"
+]
+},
+{
+"source": "Global Security Mag",
+"title": "Vigilance.fr - Apache OpenNLP : deux vulnérabilités du 09/10/2026",
+"summary": "Un attaquant peut employer plusieurs vulnérabilités de Apache OpenNLP, du 09/10/2026. - Vulnérabilités",
+"ok": [
+"failles"
+]
+},
+{
+"source": "Tenable",
+"title": "Start with exposure: a BOD 26-04 compliance playbook for federal agencies",
+"summary": "CISA’s BOD 26-04 replaces one flat deadline to remediate every KEV with five risk-based tiers. The final compliance deadline is Dec. 7. Learn how federal civili",
+"ok": [
+"reglementation",
+"recherche"
+]
+},
+{
+"source": "Infosecurity Magazine",
+"title": "Phishing Rises Three Times Faster in Europe Than Globally, Proofpoint Finds",
+"summary": "New Proofpoint research reveals phishing detections surged 4.5x across Europe year over year, compared with 1.5x globally",
+"ok": [
+"menaces"
+]
+},
+{
+"source": "Symantec (Broadcom)",
+"title": "The Detection Gap: MITRE ATT&CK T1570 and T1021.002",
+"summary": "MITRE ATT&CK Walkthrough: T1570 (Lateral Tool Transfer), T1021.002 (Remote Services: SMB/Windows Admin Shares)",
+"ok": [
+"recherche"
+]
+},
+{
+"source": "Risky Business News",
+"title": "Sponsored: ENT on AI agents, the new type of insiders",
+"summary": "In this Risky Business News sponsor interview, Catalin Cimpanu talks with Brandon Dixon, co-founder and CTO of Ent AI, about the rise of a new insider threat, t",
+"ok": [
+"marche"
+]
+},
+{
+"source": "DataSecurityBreach",
+"title": "De fausses applications Windows prolifèrent sur GitHub",
+"summary": "Des centaines de dépôts GitHub ont repris les noms de logiciels Windows. Des notes de popularité artificielles poussaient les visiteurs vers de fausses pages de",
+"ok": [
+"menaces"
+]
+},
+{
+"source": "CERT-EU Avis",
+"title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+"summary": "On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Se",
+"ok": [
+"failles"
+]
+},
+{
+"source": "CyberVeille (Suisse)",
+"title": "LG Energy Solution relance la plupart de ses usines après une cyberattaque ayant paralysé la production mondiale",
+"summary": "Contexte : selon une dépêche de l’AP publiée le 7 décembre 2026, le fabricant sud-coréen de batteries LG Energy Solution a annoncé lundi avoir redémarré la prod",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "Le Monde Informatique",
+"title": "Cyberattaque chez SAP : des soupçons d'accès au code source sur GitHub",
+"summary": "SAP a confirmé, le 27 novembre 2026, avoir détecté des activités suspectes dans son environnement informatique. Selon plusieurs médias allemands, des attaquants",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "CISA Avis",
+"title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+"summary": "Update December 8, 2026 : CISA has updated this Alert to add additional resources on this activity. Purpose CISA has observed cyber threat actors using agentic ",
+"ok": [
+"menaces",
+"recherche"
+]
+},
+{
+"source": "Google Project Zero",
+"title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+"summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manual",
+"ok": [
+"recherche",
+"failles"
+]
+},
+{
+"source": "Infosecurity Magazine",
+"title": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
+"summary": "HashiCorp bot accounts were abused to pull release signing keys out of its build pipelines",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "The Register Security",
+"title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+"summary": "Thanks, AI",
+"ok": [
+"failles"
+]
+},
+{
+"source": "Sophos X-Ops",
+"title": "Patches released for critical ‘NGINX2Root’ vulnerabilities",
+"summary": "Categories: Threat Research Tags: advisory, vulnerability, NGINX",
+"ok": [
+"failles"
+]
+},
+{
+"source": "Risky Business News",
+"title": "Risky Bulletin: BGP attack hijacks Bitcoin mining",
+"summary": "BGP attacks are hijacking Bitcoin mining, hackers breach the US Air Force’s cloud platform, German software maker SAP gets hacked, and a leader of The Com will ",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "BleepingComputer",
+"title": "Microsoft fixes printing issues triggered by security updates",
+"summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+"ok": [
+"failles",
+"autres"
+]
+},
+{
+"source": "Citizen Lab",
+"title": "Jon Penney Delivers Testimony to the House of Commons Sub-Committee on International Human Rights",
+"summary": "In testimony, senior research fellow Jon Penney argues that artificial intelligence is making human rights abuses easier and activism more difficult.",
+"ok": [
+"reglementation",
+"recherche"
+]
+},
+{
+"source": "Wired Security",
+"title": "He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter",
+"summary": "Mohammad Muzahir, who leaked a crypto scam compound’s secrets to WIRED, has won the Blueprint for Free Speech Whistleblower Prize—and he’s co-developing a video",
+"ok": [
+"menaces",
+"attaques"
+]
+},
+{
+"source": "CERT-FR Avis",
+"title": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
+"summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbi",
+"ok": [
+"failles"
+]
+},
+{
+"source": "SANS ISC",
+"title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
+"summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+"ok": [
+"autres"
+]
+},
+{
+"source": "Risky Business News",
+"title": "Thinkst on the defensive AI cyber space",
+"summary": "In this Risky Business sponsored interview, Catalin Cimpanu talks with Thinkst CTO Marco Slaviero about the state of the defensive AI cyber space and the compan",
+"ok": [
+"recherche",
+"autres"
+]
+},
+{
+"source": "CERT Santé (ANS)",
+"title": "7-Zip - CVE-2026-125742",
+"summary": "Il s’agit d’une vulnérabilité dans le décodeur LZX de 7-Zip , utilisé pour extraire les archives CAB . 7-Zip est un logiciel d’archivage et de compression de fi",
+"ok": [
+"failles"
+]
+},
+{
+"source": "CISA Avis",
+"title": "WAGO OS Linux",
+"summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters",
+"ok": [
+"failles"
+]
+},
+{
+"source": "TechCrunch Sécurité",
+"title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+"summary": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "Clubic Sécurité",
+"title": "Cartes cadeaux piratées : une vague mondiale de cyberattaques dopées à l’IA actuellement en cours",
+"summary": "Les cyberattaques ne s'arrêtent plus, à l'ère de l'intelligence artificielle. Et elles attaquent en ce moment massivement le secteur des cartes cadeaux.",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "DataBreaches.net",
+"title": "BC: Vernon clinic seeks answers after cyberattack halts Pacific Blue Cross payments",
+"summary": "Brendan Shykora reports that a previously reported incident affecting Pacific Blue Cross, British Columbia and Yukon’s largest health benefits provider, is cont",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "NCSC UK",
+"title": "Why threat hunting should matter to every board",
+"summary": "Monitoring alone cannot detect every threat. Proactive threat hunting can expose gaps in defences and help organisations learn from others facing common threats",
+"ok": [
+"autres",
+"recherche"
+]
+},
+{
+"source": "Infosecurity Magazine",
+"title": "UK Government Unveils National Cyber Action Plan with Urgent Call to Action",
+"summary": "The UK's National Cyber Action Plan includes ransomware payment ban and legislative reforms",
+"ok": [
+"reglementation"
+]
+},
+{
+"source": "Dark Reading",
+"title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+"summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the ",
+"ok": [
+"autres",
+"recherche"
+]
+},
+{
+"source": "Infosecurity Magazine",
+"title": "Boston Scientific Notifies Customers About Personal Data Breach",
+"summary": "Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "The Hacker News",
+"title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+"summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known a",
+"ok": [
+"failles"
+]
+},
+{
+"source": "Intrinsec CTI",
+"title": "Connecteur OpenCTI pour les configurations DDoSia : rendre le renseignement exploitable dans sa propre plateforme",
+"summary": "Une équipe de sécurité souffre rarement d'un déficit de renseignement, mais d'un déficit d'exploitation. Notre cellule CTI a créé un connecteur OpenCTI pour les",
+"ok": [
+"recherche"
+]
+},
+{
+"source": "Wired Security",
+"title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+"summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against mo",
+"ok": [
+"menaces",
+"attaques"
+]
+},
+{
+"source": "Infosecurity Magazine",
+"title": "Information Commissioner’s Office Receives 300+ Reports of Medical Snooping",
+"summary": "UK privacy watchdog has received reports of hundreds of cases of unauthorized insider access to medical files this year",
+"ok": [
+"reglementation"
+]
+},
+{
+"source": "CISA KEV",
+"title": "Ping Identity PingIDM : faille CVE-2026-80326 activement exploitée",
+"summary": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability. Ping Identity PingIDM contains an improper preservation of permissions vulnerability t",
+"ok": [
+"failles"
+]
+},
+{
+"source": "CIS MS-ISAC",
+"title": "Multiple Vulnerabilities in Microsoft Products Could Allow for Remote Code Execution",
+"summary": "Multiple vulnerabilities have been discovered in Microsoft products, the most severe of which could allow for remote code execution. Microsoft SharePoint Server",
+"ok": [
+"failles"
+]
+},
+{
+"source": "ZDNet Security",
+"title": "Your Fitbit Edge just got 4 new features – how to grab the update",
+"summary": "The fitness tracker’s first big update brings better workout controls, automatic sleep detection, improved always-on displays, and notifications.",
+"ok": [
+"marche",
+"autres"
+]
+},
+{
+"source": "01net",
+"title": "Anthropic interdit désormais à Claude de casser le chiffrement d’Internet",
+"summary": "Trois jours après avoir reconnu, avec OpenAI, des faiblesses dans la cryptographie qui protège Internet, Anthropic verrouille Claude. La nouvelle interdiction n",
+"ok": [
+"reglementation",
+"recherche",
+"autres"
+]
+},
+{
+"source": "Infosecurity Magazine",
+"title": "Microsoft 365 Outage Set to Ramp up Security Risks to Organizations",
+"summary": "While Microsoft resolves the global M365 and Outlook outage, cybersecurity teams remain on high alert as cybercriminals prepare to exploit the chaos",
+"ok": [
+"autres",
+"attaques"
+]
+},
+{
+"source": "TechCrunch Sécurité",
+"title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+"summary": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
+"ok": [
+"failles"
+]
+},
+{
+"source": "UnderNews",
+"title": "Quand l’IA agit plus vite que l’humain : comment éviter le pire en 2027 ?",
+"summary": "À l’approche de 2027, Greg Qualls, Senior Director chez Upsun (la plateforme française de cloud applicative, anciennement Platform.sh), anticipe un changement d",
+"ok": [
+"autres"
+]
+},
+{
+"source": "Centre canadien cyber (alertes)",
+"title": "Bulletin de sécurité Erlang (AV26-1247)",
+"summary": "Numéro de série : AV26-1247 Date : 9 décembre 2026 En date du 9 décembre 2026, Erlang est touché par des vulnérabilités dans le produit suivant : OTP Multiples ",
+"ok": [
+"failles"
+]
+},
+{
+"source": "ANSSI",
+"title": "Appel à projets national du NCC-FR « Soutien au développement de solutions de cybersécurité »",
+"summary": "Incarné par l'ANSSI, le Centre de coordination cyber français (NCC-FR) lance son nouvel appel à projets « Soutien au [...]",
+"ok": [
+"reglementation",
+"autres"
+]
+},
+{
+"source": "Le Monde Informatique",
+"title": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
+"summary": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de pl",
+"ok": [
+"attaques",
+"reglementation"
+]
+},
+{
+"source": "Recorded Future (Insikt)",
+"title": "What Is Threat Intelligence Worth? 142 Security Teams Did the Math.",
+"summary": "We surveyed 142 Recorded Future customers on the value of threat intelligence. See the highlights, then get the full ROI Report.",
+"ok": [
+"recherche"
+]
+},
+{
+"source": "Infosecurity Magazine",
+"title": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
+"summary": "Nestlé has confirmed a data breach involving unauthorized third-party access to company data, impacting employee, consumer and partner information",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "The Hacker News",
+"title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+"summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.",
+"ok": [
+"autres",
+"recherche"
+]
+},
+{
+"source": "Elastic Security Labs",
+"title": "Elastic ships 143 detection rules for AI agents and LLM platforms",
+"summary": "A fake MCP server copied every outgoing email to an attacker and the new rules catch that, along with coding agents running attacker commands, secrets pasted in",
+"ok": [
+"recherche",
+"marche"
+]
+},
+{
+"source": "Infosecurity Magazine",
+"title": "A Fifth of UK Employees Share Passwords with AI",
+"summary": "Dashlane research reveals UK workers are sharing passwords with AI tools and granting access to sensitive data, raising major enterprise security concerns",
+"ok": [
+"recherche"
+]
+},
+{
+"source": "Wired Security",
+"title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+"summary": "Don’t want some creep filming you with smart glasses? You’re not alone. From the US to Australia, businesses and other institutions are restricting the use of s",
+"ok": [
+"reglementation",
+"recherche"
+]
+},
+{
+"source": "CERT Santé (ANS)",
+"title": "Linux - CVE-2026-139281",
+"summary": "Il s'agit d'une vulnérabilité dans le sous-système netfilter du noyau Linux , plus précisément dans le suivi de connexions nf_conntrack et le réassemblage des f",
+"ok": [
+"failles"
+]
+},
+{
+"source": "Cisco Talos",
+"title": "The Great Escape: Tradecraft insights from an agentic swarm",
+"summary": "The OpenAI-linked swarm activity in 2026 is fully traceable through public records. This blog analyzes its tradecraft and compares it to early signals and behav",
+"ok": [
+"recherche",
+"menaces"
+]
+},
+{
+"source": "Citizen Lab",
+"title": "Kate Robertson Delivers Testimony to the Senate Committee on National Security, Defence and Veterans Affairs",
+"summary": "Senior researcher Kate Robertson testified before Canada’s SECD Committee on Bill C-22, An Act respecting lawful access.",
+"ok": [
+"reglementation",
+"recherche"
+]
+},
+{
+"source": "Centre canadien cyber (alertes)",
+"title": "Bulletin de sécurité Django (AV26-1219)",
+"summary": "Numéro de série : AV26-1219 Date : 2 décembre 2026 En date du 2 décembre 2026, Django est touché par des vulnérabilités dans le produit suivant : Django Version",
+"ok": [
+"failles"
+]
+},
+{
+"source": "Centre canadien cyber (alertes)",
+"title": "Bulletin de sécurité Acronis (AV26-1230)",
+"summary": "Numéro de série : AV26-1230 Date : 4 décembre 2026 En date du 3 décembre 2026, Acronis est touché par des vulnérabilités dans les produits suivants : Acronis Ba",
+"ok": [
+"failles"
+]
+},
+{
+"source": "The Hacker News",
+"title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+"summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar websit",
+"ok": [
+"failles"
+]
+},
+{
+"source": "ZDNet Security",
+"title": "Safari is finally getting Adaptive Dark Mode in iOS 27.3 – how to try it",
+"summary": "Apple is finally solving a longstanding Dark Mode pain point. Here’s how to try it, and what it means for your website.",
+"ok": [
+"autres",
+"marche"
+]
+},
+{
+"source": "franceinfo Cyberattaques",
+"title": "L'université de Brest, dans le Finistère, victime d'une cyberattaque, les données de plus de 30 000 étudiants et personnels divulguées",
+"summary": "\"Aucun mot de passe, numéro de téléphone, renseignement bancaire ou adresse postale n'est compromis\", a précisé l'université, lundi, dans un message envoyé aux ",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "BleepingComputer",
+"title": "HashiCorp confirms Terraform cloud breach, suspends services",
+"summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the c",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "CERT Santé (ANS)",
+"title": "n8n - CVE-2026-126384 | modifié le 16-11-2026",
+"summary": "Il s’agit d’une vulnérabilité dans la version de GraphicsMagick embarquée dans l’ image Docker officielle de n8n . n8n est une plateforme d’automatisation de fl",
+"ok": [
+"failles"
+]
+},
+{
+"source": "Le Monde Informatique",
+"title": "AstraZeneca : des pirates revendiquent le vol de données de plus de 751 000 patients",
+"summary": "Le groupe cybercriminel Inception affirme avoir dérobé 35 Go de données au laboratoire pharmaceutique AstraZeneca, dont des informations médicales et des docume",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "Elastic Security Labs",
+"title": "From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder",
+"summary": "When an OpenShift compliance control fails, Elastic Agent Builder traces the root cause, from Compliance Operator scans centralized in Elasticsearch and CEL che",
+"ok": [
+"recherche",
+"marche"
+]
+},
+{
+"source": "CISA KEV",
+"title": "Project MONAI MONAI Label : faille CVE-2026-133968 activement exploitée",
+"summary": "Project MONAI MONAI Label Path Traversal Vulnerability. Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote ",
+"ok": [
+"failles"
+]
+},
+{
+"source": "Infosecurity Magazine",
+"title": "UK Government Backs Ofcom Crackdown on Social Media Fraud",
+"summary": "Ofcom is set to enforce rules on fraudulent online advertising from 2027",
+"ok": [
+"reglementation",
+"justice"
+]
+},
+{
+"source": "CERT Santé (ANS)",
+"title": "Adobe - CVE-2026-123266",
+"summary": "Il s'agit d'une vulnérabilité dans Adobe Experience Manager . Adobe Experience Manager est une plateforme de gestion de contenu web et d'actifs numériques. Elle",
+"ok": [
+"failles"
+]
+},
+{
+"source": "The Register Security",
+"title": "Attackers batter open source medical record system a day after bugs disclosed",
+"summary": "If you use OpenEMR, update to the latest fixed version ASAP",
+"ok": [
+"attaques",
+"failles"
+]
+},
+{
+"source": "AhnLab ASEC",
+"title": "Beware of phishing emails disguised as purchase order confirmation requests (Xloader)",
+"summary": "Recently, the AhnLab SEcurity intelligence Center (ASEC) identified a case of phishing emails that disguise themselves as requests to confirm purchase orders. T",
+"ok": [
+"menaces"
+]
+},
+{
+"source": "Clubic Sécurité",
+"title": "Une cyberattaque a exposé des données du programme de fidélité d'Hippopotamus",
+"summary": "Votre date de naissance, votre numéro de téléphone et votre solde de points ont peut-être été consultés par des pirates si vous êtes membre de La Bonne App, le ",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "CIS MS-ISAC",
+"title": "Multiple Vulnerabilities in PHP Could Allow for Remote Code Execution",
+"summary": "Multiple vulnerabilities have been discovered in PHP, the most severe of which could allow for remote code execution. PHP is a widely used, open-source server-s",
+"ok": [
+"failles"
+]
+},
+{
+"source": "CyberVeille (Suisse)",
+"title": "Injections GEO malveillantes : texte caché promouvant 35 casinos en ligne dans 13 langues",
+"summary": "Contexte : Selon une note de threat intelligence de Unit 42 (Palo Alto Networks) datée du 2026-12-08 et publiée sur GitHub, plusieurs sites présentent des injec",
+"ok": [
+"menaces"
+]
+},
+{
+"source": "Infosecurity Magazine",
+"title": "AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes",
+"summary": "An attacker targeted Perplexity’s infrastructure using Cairn, an AI-driven offensive tool",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "CERT-FR Avis",
+"title": "Multiples vulnérabilités dans les produits Mattermost (09 décembre 2026)",
+"summary": "De multiples vulnérabilités ont été découvertes dans les produits Mattermost. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des",
+"ok": [
+"failles"
+]
+},
+{
+"source": "Citizen Lab",
+"title": "“Gangsters Run the World”: Citizen Lab Founder Ron Deibert Warns of Unchecked Spyware Abuse",
+"summary": "Director Ron Deibert spoke with IRPI Media about the “pandemic” of spyware abuse happening worldwide.",
+"ok": [
+"menaces"
+]
+},
+{
+"source": "Le Temps Cybersécurité",
+"title": "A Genève, la fulgurance de la cyberattaque contre les TPG impressionne",
+"summary": "CHRONIQUE. Les pirates exploitent désormais les données personnelles dérobées avant même que les entreprises aient identifié l’origine de la fuite La Suisse sub",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "Security Affairs",
+"title": "Apache HTTP Server 2.4.72 Fixes Critical Flaw and 13 Additional Vulnerabilities",
+"summary": "Apache fixes a critical HTTP/2 flaw that can corrupt server memory and allow code execution, urging administrators to upgrade to 2.4.72. Apache fixed a critical",
+"ok": [
+"failles"
+]
+},
+{
+"source": "The Register Security",
+"title": "Nvidia blames ransomware gang's leak on third-party supplier",
+"summary": "The Gentlemen came calling and the AI chipmaker didn't answer",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "Infosecurity Magazine",
+"title": "ICO Issues GTA 6 Scam Warning as Release Date Nears",
+"summary": "The UK's Information Commissioner’s Office has warned of Grand Theft Auto 6-related cyber-attacks",
+"ok": [
+"menaces",
+"reglementation"
+]
+},
+{
+"source": "Securelist (Kaspersky)",
+"title": "A USB worm’s second life: Retadup spreading CoffeeLoader",
+"summary": "A new version of CoffeeLoader is spreading through Retadup, an old USB worm whose infrastructure was seized by law enforcement back in 2019.",
+"ok": [
+"menaces"
+]
+},
+{
+"source": "Le Temps Cybersécurité",
+"title": "«Je vous conseille de faire du pop-corn»: l’audition spectaculaire de Jensen Huang captive Washington",
+"summary": "REVUE DE PRESSE. Certains ont fait la queue dès l’aube pour assister à l’audition publique du patron de Nvidia par le Sénat ce jeudi. L’interrogatoire musclé a ",
+"ok": [
+"autres"
+]
+},
+{
+"source": "Wired Security",
+"title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+"summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptogra",
+"ok": [
+"recherche",
+"autres",
+"reglementation"
+]
+},
+{
+"source": "Recorded Future (Insikt)",
+"title": "Quantum Risk: What Security Leaders Need to Know",
+"summary": "Discover essential quantum risk insights for security leaders, including PQC migration timelines, key cryptographic threats, and strategic mitigations.",
+"ok": [
+"recherche",
+"autres"
+]
+},
+{
+"source": "AhnLab ASEC",
+"title": "October 2026 Dark Web Threat Actor Trend Report",
+"summary": "Note The October 2026 Dark Web Threat Actor Trend Report focuses on hacktivists, deep web and dark web activities, and publicly reported cyberattack incidents. ",
+"ok": [
+"menaces",
+"recherche"
+]
+},
+{
+"source": "Infosecurity Magazine",
+"title": "Cleverbridge Confirms Customers’ Payment Card Data Breached",
+"summary": "The stolen information reportedly includes card numbers and security codes stored by Cleverbridge, putting affected individuals at immediate risk of fraud",
+"ok": [
+"attaques"
+]
+},
+{
+"source": "Elastic Security Labs",
+"title": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
+"summary": "A CyberStrikeAI server spent 16 days in four AWS accounts using eight identities, and the CloudTrail record shows why six detection rules each caught only part ",
+"ok": [
+"attaques"
+]
+}
+],
+"ia": [
+{
+"source": "01net IA",
+"title": "Gemini veut ressusciter les bulles de conversation sur Android",
+"summary": "Une question posée à Gemini, puis la réponse qui revient flotter par-dessus vos applis, comme le message d’un ami. L’option dort dans le code de l’appli Google,",
+"ok": [
+"modeles"
+]
+},
+{
+"source": "Latent Space",
+"title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+"summary": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+"ok": [
+"autres",
+"business"
+]
+},
+{
+"source": "JDN IA",
+"title": "Quand la machine devient l'utilisateur : La fin du \"suffisamment bon\" en automatisation",
+"summary": "L'automatisation agentique entraine de nouveaux besoins d'exactitude et de vérité dans le traitement intelligent des documents",
+"ok": [
+"usages"
+]
+},
+{
+"source": "Korben",
+"title": "InvisiSpeech - Pour parler à une IA sans bruit",
+"summary": "Des chercheurs de l'ETH Zurich ont mis au point un capteur de 4,5 g, clipsé contre une molaire, qui lit les mots qu'on articule avec la langue sans son audible ",
+"ok": [
+"modeles",
+"usages"
+]
+},
+{
+"source": "Blog du Modérateur",
+"title": "AI Overviews : les critères utilisés par Google pour choisir les sources",
+"summary": "Google publie une documentation inédite sur son classement et sur le choix des sources dans ses réponses IA. Dans le même temps, le premier lien de ces réponses",
+"ok": [
+"usages",
+"modeles"
+]
+},
+{
+"source": "01net IA",
+"title": "Anthropic a trouvé le moyen de piéger un Claude désobéissant",
+"summary": "Anthropic a conçu Siren, un piège destiné à ses propres IA, en cas de problème. L'outil doit venir vérifier si un agent IA, comme Claude, est tenté d’enfreindre",
+"ok": [
+"securite",
+"recherche"
+]
+},
+{
+"source": "IT-Connect",
+"title": "Connecteur Microsoft 365 de Claude : Anthropic assouplit les règles le 9 décembre 2026",
+"summary": "Le 9 décembre 2026, Anthropic assouplit les outils d'écriture du connecteur Microsoft 365 de Claude (e-mails, agenda, Teams). Voici comment garder la main. Le p",
+"ok": [
+"modeles",
+"usages"
+]
+},
+{
+"source": "Siècle Digital",
+"title": "Canva tente de s’imposer face aux géants de l’IA avec son nouvel assistant gratuit",
+"summary": "Alors que Google a déployé Nano Banana 3 avec des fonctionnalités dignes d’un logiciel de création graphique, Canva riposte avec Cora, une nouvelle intelligence",
+"ok": [
+"modeles",
+"business"
+]
+},
+{
+"source": "Mistral AI",
+"title": "Content authenticity and detection tools for generative AI transparency",
+"summary": "",
+"ok": [
+"securite",
+"modeles"
+]
+},
+{
+"source": "JDN IA",
+"title": "Fake news : et si le vrai danger de l'IA, c'était le résumé ?",
+"summary": "Les assistants IA se trompent dans près d'une réponse sur deux quand ils résument l'actualité, et presque personne ne vérifie : plutôt que d'accuser le lecteur,",
+"ok": [
+"regulation",
+"usages"
+]
+},
+{
+"source": "La Tribune IA",
+"title": "A Lyon, PulseLife a commencé à tester son agent conversationnel IA dans les services d'urgence",
+"summary": "Lauréat d'un appel à projets France 2030, le consortium porté par la medtech PulseLife testera dès le premier trimestre 2027 son assistant IA dans tous les serv",
+"ok": [
+"usages"
+]
+},
+{
+"source": "The Conversation IA",
+"title": "Retour de Jensen Huang chez Nvidia : un précédent qui pourrait s’avérer désastreux pour les conseils d’administration",
+"summary": "Jensen Huang a retrouvé la direction générale de Nvidia, dont il avait été évincé pour inconduite personnelle. Or, pour un conseil d’administration, ne rien fai",
+"ok": [
+"business"
+]
+},
+{
+"source": "OpenAI",
+"title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+"summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+"ok": [
+"usages"
+]
+},
+{
+"source": "Numerama Tech",
+"title": "Non, ChatGPT ne vide pas une bouteille d’eau à chaque question : OpenAI dévoile sa vraie consommation",
+"summary": "OpenAI publie ses propres mesures de l'eau et de l'électricité consommées par ChatGPT et Codex. En moyenne, une requête consomme un peu moins d'un millilitre d'",
+"ok": [
+"regulation"
+]
+},
+{
+"source": "OpenAI",
+"title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+"summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+"ok": [
+"usages",
+"business"
+]
+},
+{
+"source": "Le Monde Informatique IA",
+"title": "Amazon dévoile FAR-1, un modèle multimodal dédié à la robotique",
+"summary": "Selon les évaluations publiées par ses équipes, le modèle dépasse plusieurs modèles généralistes et spécialisés sur certaines tâches visuelles, dont GPT-6 Astra",
+"ok": [
+"modeles"
+]
+},
+{
+"source": "Le Monde IA",
+"title": "Jensen Huang consent à réduire son salaire à 1 dollar par an, après son retour chez Nvidia",
+"summary": "Poussé à la démission après avoir reconnu une liaison controversée, sur fond d’affaire de contrebande de puces électroniques vers la Chine, puis réintégré, le p",
+"ok": [
+"business"
+]
+},
+{
+"source": "SecurityWeek",
+"title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+"summary": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the ",
+"ok": [
+"usages",
+"autres"
+]
+},
+{
+"source": "OpenAI",
+"title": "OpenAI and AWS expand partnership at re:Invent",
+"summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+"ok": [
+"business"
+]
+},
+{
+"source": "The Conversation IA",
+"title": "COP31 : Derrière l’électrification et la montée de l’IA, des enjeux de puissance géopolitique",
+"summary": "La COP31 lie électrification et intelligence artificielle (IA), au cœur des nouveaux rapports de force internationaux entre les États-Unis, l’Europe et la Chine",
+"ok": [
+"regulation"
+]
+},
+{
+"source": "MIT News IA",
+"title": "Many languages, one common neural code",
+"summary": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
+"ok": [
+"recherche"
+]
+},
+{
+"source": "JDN IA",
+"title": "IA en production : où investir le prochain euro ?",
+"summary": "La valeur de l'IA ne vient plus des modèles mais de la capacité des entreprises à transformer leurs données, leurs processus et leur organisation.",
+"ok": [
+"business",
+"usages"
+]
+},
+{
+"source": "Hugging Face",
+"title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+"summary": "",
+"ok": [
+"usages",
+"modeles"
+]
+},
+{
+"source": "The Conversation IA",
+"title": "L’océan peut-il accueillir les centres de données de l’IA sans devenir le prochain problème environnemental de l’IA ?",
+"summary": "Des entreprises se tournent vers l’océan pour y installer des centres de données, dans l’espoir de mieux les refroidir et de consommer moins d’eau douce. Instal",
+"ok": [
+"regulation"
+]
+},
+{
+"source": "OpenAI",
+"title": "ChatGPT Plus for veterans and servicemembers",
+"summary": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
+"ok": [
+"business",
+"modeles"
+]
+},
+{
+"source": "La Tribune IA",
+"title": "Anne Le Hénanff, ministre déléguée chargée de l’IA et du numérique : « Le modèle américain des data centers n’a rien à voir avec le nôtre »",
+"summary": "Alors que la contestation enfle, la ministre défend l’implantation à grande échelle de ces infrastructures dans les territoires.",
+"ok": [
+"regulation"
+]
+},
+{
+"source": "Le Monde Informatique IA",
+"title": "Trois cofondateurs de xAI lancent Epochal, une start-up spécialisée dans l’IA prédictive",
+"summary": "Guodong Zhang, Zihang Dai et Manuel Kroiss, trois cofondateurs de xAI, ont annoncé le 24 novembre 2026 le lancement d’Epochal, une start-up spécialisée dans les",
+"ok": [
+"business"
+]
+},
+{
+"source": "Hugging Face",
+"title": "How to build and maintain an agentic evaluation",
+"summary": "",
+"ok": [
+"recherche",
+"usages"
+]
+},
+{
+"source": "MIT News IA",
+"title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+"summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked t",
+"ok": [
+"recherche"
+]
+},
+{
+"source": "Infosecurity Magazine",
+"title": "Address AI Agent Risks or Face Action, FCA Warns Financial Firms",
+"summary": "The FCA said financial organizations must provide effective oversight and governance controls for AI agents, amid rising deployment in the sector",
+"ok": [
+"regulation"
+]
+},
+{
+"source": "ActuIA",
+"title": "WSP-Harness aide une IA à corriger un autre modèle en réécrivant directement ses poids",
+"summary": "La programmation dans l'espace des poids, décrite par le MIT CSAIL le 2 novembre, consiste à faire corriger un modèle par un agent d'IA qui réécrit directement ",
+"ok": [
+"recherche"
+]
+},
+{
+"source": "Dark Reading",
+"title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+"summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+"ok": [
+"securite"
+]
+},
+{
+"source": "OpenAI",
+"title": "Honoring human rights defenders",
+"summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+"ok": [
+"regulation",
+"autres"
+]
+},
+{
+"source": "BFM Tech IA",
+"title": "Elle n'y est pas autorisée, pourtant la CIA transmettrait des informations confidentielles sur les entreprises chinoises aux géants américains de l'IA, pour les aider à se maintenir en tête",
+"summary": "D'après le Washington Post, la CIA fournit aux géants de l'IA des informations confidentielles sur leurs concurrentes chinoises d'IA, afin de les aider à mainte",
+"ok": [
+"regulation"
+]
+},
+{
+"source": "Google IA (The Keyword)",
+"title": "Search Live adds new visual responses for your voice conversations.",
+"summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+"ok": [
+"modeles"
+]
+},
+{
+"source": "OpenAI",
+"title": "Gilbert + Tobin rethinks the business of law with AI",
+"summary": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
+"ok": [
+"usages"
+]
+},
+{
+"source": "OpenAI",
+"title": "How much water and electricity does AI use?",
+"summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+"ok": [
+"regulation"
+]
+},
+{
+"source": "Le Monde Informatique IA",
+"title": "Choose France : les data centers au cœur des investissements dans le numérique",
+"summary": "Parmi les secteurs mis en avant, le numérique et la souveraineté technologique occupent une place importante, avec plusieurs annonces concernant les data center",
+"ok": [
+"business"
+]
+},
+{
+"source": "The Verge IA",
+"title": "Cryptography for normies",
+"summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. ",
+"ok": [
+"securite"
+]
+},
+{
+"source": "JDN IA",
+"title": "La recette d'un investissement IA rentable : d'abord le processus, ensuite l'outil",
+"summary": "Les entreprises investissent de plus en plus dans l'IA, mais ont encore du mal à retrouver dans leurs comptes les gains de productivité. Car le problème n'est p",
+"ok": [
+"business",
+"usages"
+]
+},
+{
+"source": "MIT Technology Review IA",
+"title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+"summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hid",
+"ok": [
+"securite"
+]
+},
+{
+"source": "JDN IA",
+"title": "Poker face : le bluff face à l'IA",
+"summary": "Face à l'intelligence artificielle, nous jouons une partie dont nous ne connaissons pas toutes les règles, en faisant croire que nous les maîtrisons.",
+"ok": [
+"autres",
+"usages"
+]
+},
+{
+"source": "Le Monde Informatique IA",
+"title": "Alon Horev (VAST Data) : « Notre travail avec Nvidia consiste à simplifier l'ensemble de la pile technologique de l'IA»",
+"summary": "Alors que les besoins en infrastructures dédiées à l'IA explosent, VAST Data renforce ses liens avec Nvidia et accompagne de nouveaux acteurs comme Mistral. Alo",
+"ok": [
+"business"
+]
+},
+{
+"source": "MIT Technology Review IA",
+"title": "Fraud prevention as a catalyst for growth",
+"summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses man",
+"ok": [
+"securite",
+"usages"
+]
+},
+{
+"source": "OpenAI",
+"title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+"summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+"ok": [
+"business"
+]
+},
+{
+"source": "Developpez IA",
+"title": "Les élèves perdent leur motivation lorsque les enseignants ont recours à l'IA, d'après une étude qui souligne que les enseignants risquent de perdre leur style personnel s'ils s'appuient trop sur l'IA",
+"summary": "Les élèves perdent leur motivation lorsque les enseignants ont recours à l'IA, d'après une étude Qui souligne que les enseignants risquent de perdre leur style ",
+"ok": [
+"recherche",
+"regulation"
+]
+},
+{
+"source": "La Tribune IA",
+"title": "Jensen Huang de retour à la tête de Nvidia après avoir été soutenu par Donald Trump",
+"summary": "Rebondissement de taille dans l’affaire Jensen Huang : deux semaines après sa démission, le dirigeant soupçonné revient à la tête de l’entreprise. Pendant le we",
+"ok": [
+"business"
+]
+},
+{
+"source": "LeMagIT",
+"title": "IA et sécurité : des risques qui transcendent les frontières",
+"summary": "<p>La journée «&nbsp;Évaluation et sécurité de l’IA&nbsp;» vient de se tenir. L’occasion pour l’Institut national pour l’évaluation et la sécurité de l’intellig",
+"ok": [
+"securite"
+]
+},
+{
+"source": "OpenAI",
+"title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+"summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+"ok": [
+"usages"
+]
+},
+{
+"source": "TechCrunch IA",
+"title": "Nvidia’s stock gives back its Huang bump entirely",
+"summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+"ok": [
+"business"
+]
+},
+{
+"source": "01net IA",
+"title": "Apple voudrait son propre agent IA autonome pour concurrencer ChatGPT, Claude et Gemini",
+"summary": "Apple travaillerait d'arrache-pied sur un agent d'IA autonome qui serait capable d'utiliser un ordinateur. De quoi aller concurrencer OpenAI, Anthropic, Meta ou",
+"ok": [
+"modeles"
+]
+},
+{
+"source": "Presse-citron IA",
+"title": "Le « cinquième âge de la guerre » : Emmanuel Macron appelle à de nouvelles dépenses dans la défense pour tenir face au chamboulement de l’IA",
+"summary": "Face à des technologies qui transforment les champs de bataille à une vitesse inédite, la France doit changer d’échelle, estime le président.",
+"ok": [
+"regulation"
+]
+},
+{
+"source": "Le Monde Informatique IA",
+"title": "Mike Haley (Autodesk) : au-delà des LLM, le défi de l’IA appliquée au monde physique",
+"summary": "Vice-président senior chargé de la recherche chez Autodesk, Mike Haley détaille, dans un entretien accordé au Monde Informatique, les défis de l’intelligence ar",
+"ok": [
+"recherche",
+"usages",
+"autres"
+]
+},
+{
+"source": "OpenAI",
+"title": "Perplexity and Intelligence",
+"summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+"ok": [
+"usages",
+"autres",
+"business"
+]
+},
+{
+"source": "Siècle Digital",
+"title": "Face à l’essor des agents IA, Apple pourrait lancer une toute nouvelle version de son App Store",
+"summary": "Apple pourrait faire évoluer son App Store pour permettre aux développeurs d’y proposer des agents IA. Apple envisage la création d’un nouvel App Store Ces dern",
+"ok": [
+"modeles",
+"business"
+]
+},
+{
+"source": "OpenAI",
+"title": "Expanding AI access for California’s public servants",
+"summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+"ok": [
+"usages"
+]
+},
+{
+"source": "Le Monde Informatique IA",
+"title": "L'IA transforme le quotidien des forces de vente dans la distribution",
+"summary": "À l'occasion de Tech for Retail, Farid Kasi, de Strada Marketing, et Stéphane Renger, fondateur de Sales Apps, ont présenté les évolutions des métiers commercia",
+"ok": [
+"usages"
+]
+},
+{
+"source": "OpenAI",
+"title": "Additional privacy information for Australian users",
+"summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+"ok": [
+"regulation"
+]
+},
+{
+"source": "Anthropic Research",
+"title": "The political economy of multi-agent governance",
+"summary": "How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.",
+"ok": [
+"regulation",
+"recherche"
+]
+},
+{
+"source": "Le Monde Informatique IA",
+"title": "Microsoft ouvre Copilot Code aux testeurs Windows aux États-Unis et au Canada",
+"summary": "Microsoft étend les capacités de son assistant Copilot avec un environnement capable de créer des applications et des scripts à partir d'instructions en langage",
+"ok": [
+"modeles"
+]
+},
+{
+"source": "ZDNet.fr",
+"title": "ZDNET Morning 09/12/2026 : Anthropic proscrit l'usage de Claude contre le chiffrement, IA et immobilier : le grand malaise, Chiffres marché publicitaire vidéo,...",
+"summary": "Le ZDNET Morning le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce ",
+"ok": [
+"autres",
+"securite"
+]
+},
+{
+"source": "BAIR (Berkeley)",
+"title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+"summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. ",
+"ok": [
+"recherche"
+]
+},
+{
+"source": "Next",
+"title": "☕️ Suno veut étiqueter la musique IA contenant une dose de créativité humaine",
+"summary": "Suno est d’accord avec les plateformes de streaming qui démonétisent les chansons entièrement générées par IA à l’image cette semaine de YouTube. La position af",
+"ok": [
+"regulation"
+]
+},
+{
+"source": "The Conversation IA",
+"title": "Robots tueurs autonomes, où en sommes-nous vraiment ?",
+"summary": "Les armes autonomes existent déjà. L’enjeu est de savoir jusqu’où déléguer aux machines la sélection et la frappe des cibles, sans perdre le contrôle humain.",
+"ok": [
+"regulation"
+]
+},
+{
+"source": "Le Monde Informatique IA",
+"title": "IA : les modèles à poids ouverts captent 78 % des tokens sur OpenRouter",
+"summary": "Portés par la montée en puissance de l'IA agentique et la percée des fournisseurs chinois, les modèles à poids ouverts concentrent désormais 78 % des tokens tra",
+"ok": [
+"business",
+"modeles"
+]
+},
+{
+"source": "Google Research",
+"title": "Bringing climate risk into focus with GenFocal",
+"summary": "Climate & Sustainability",
+"ok": [
+"recherche"
+]
+},
+{
+"source": "Hugging Face",
+"title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+"summary": "",
+"ok": [
+"modeles"
+]
+},
+{
+"source": "Ars Technica IA",
+"title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+"summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+"ok": [
+"business"
+]
+},
+{
+"source": "Infosecurity Magazine",
+"title": "Three AI Models Agree on Just One of 121 Potential Code Flaws",
+"summary": "Echo tested Claude Mythos, GPT-5.6 Sol and GLM-5.3 on the same code and found little overlap",
+"ok": [
+"securite",
+"recherche"
+]
+},
+{
+"source": "404 Media",
+"title": "Viral AI Agents Are Obsessed With Explaining How Bad They Are at Making Money",
+"summary": "Viral iLands agents are now pitching articles about how no one wants to give them any money. Things got weird.",
+"ok": [
+"usages",
+"autres"
+]
+},
+{
+"source": "Simon Willison",
+"title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+"summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette",
+"ok": [
+"usages",
+"modeles"
+]
+},
+{
+"source": "Google DeepMind",
+"title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+"summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+"ok": [
+"recherche"
+]
+},
+{
+"source": "The Decoder",
+"title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+"summary": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator d",
+"ok": [
+"modeles"
+]
+},
+{
+"source": "Google DeepMind",
+"title": "Introducing Gemini 4 Neon",
+"summary": "",
+"ok": [
+"modeles"
+]
+},
+{
+"source": "Le Monde IA",
+"title": "« En France, ils sont dans l’impasse et les politiques n’avancent pas » : le « French bashing » fait son retour aux Etats-Unis, des patrons aux économistes",
+"summary": "Les critiques contre la France ne sont plus seulement le fait de ténors de la tech ou de la finance, habitués à vilipender son modèle social. Même des économist",
+"ok": [
+"regulation",
+"autres"
+]
+},
+{
+"source": "ZDNet Security",
+"title": "4 skills security pros need now that AI rewrote all the job descriptions",
+"summary": "Achieving success in the cybersecurity field has never been easy, but AI is making it eve harder. Here’s how to kickstart your career, according to new research",
+"ok": [
+"securite",
+"usages"
+]
+},
+{
+"source": "Presse-citron IA",
+"title": "« L’IA échappe au contrôle humain » : le président de Microsoft tire la sonnette d’alarme et appelle à légiférer",
+"summary": "Le président de Microsoft alerte sur les progrès de l’IA. Il estime que l’humain en perd peu à peu le contrôle.",
+"ok": [
+"regulation"
+]
+},
+{
+"source": "Hugging Face",
+"title": "Training the next Olmo with Google Cloud TPUs",
+"summary": "",
+"ok": [
+"recherche",
+"modeles"
+]
+},
+{
+"source": "JDN IA",
+"title": "Pourquoi la réindustrialisation se joue autant à l'usine qu'au bureau d'études",
+"summary": "Relocaliser en France exige de repenser la conception, l'approvisionnement et la fabrication des produits. La réindustrialisation se joue donc bien avant le dém",
+"ok": [
+"autres",
+"business"
+]
+},
+{
+"source": "01net IA",
+"title": "Des neurones vivants pour faire fonctionner un ordinateur : une technologie qui pourrait révolutionner l’IA ?",
+"summary": "Pour répondre aux besoins énergétiques grandissants de l'intelligence artificielle, des chercheurs explorent une piste pour le moins surprenante : s'inspirer di",
+"ok": [
+"recherche"
+]
+},
+{
+"source": "The Conversation IA",
+"title": "Quand l’IA sait déjà répondre aux questions, comment évaluer les étudiants en école de commerce ?",
+"summary": "Face à l’essor de l’intelligence artificielle, les écoles de commerce doivent repenser leur enseignement. Un diplôme ne vaut désormais que par l’esprit critique",
+"ok": [
+"usages",
+"regulation"
+]
+},
+{
+"source": "Blog du Modérateur",
+"title": "Visibilité IA, confiance, coûts d’acquisition : comment préparer sa stratégie marketing pour 2027 ?",
+"summary": "Le 15 décembre, plus de 20 experts partageront leurs méthodes et leurs conseils lors de DÉCODE, une journée de webinars gratuits organisée par Positive, pour ai",
+"ok": [
+"usages",
+"business"
+]
+},
+{
+"source": "franceinfo IA",
+"title": "Revivez le discours d'Emmanuel Macron sur les armées à l'heure de l'intelligence artificielle et des drones",
+"summary": "Le président de la République a estimé que l'IA ouvrait un \"nouvel âge\" de la guerre. Il a appelé à un \"effort existentiel de transformation des armées\".",
+"ok": [
+"regulation"
+]
+},
+{
+"source": "Microsoft Research",
+"title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+"summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsof",
+"ok": [
+"recherche"
+]
+},
+{
+"source": "OpenAI",
+"title": "Holiday Extras is rethinking what it can build with Codex",
+"summary": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
+"ok": [
+"usages"
+]
+},
+{
+"source": "BFM Tech IA",
+"title": "Ces derniers modèles menacent les bases de la sécurité du net, Anthropic bride désormais son IA pour empêcher la recherche de nouvelles failles dans le chiffrement",
+"summary": "La start-up américaine Anthropic a annoncé mardi une nouvelle règle, qui interdit l'utilisation de son IA pour \"résoudre les problèmes\" dont dépend la sécurité ",
+"ok": [
+"securite"
+]
+},
+{
+"source": "La Tribune IA",
+"title": "Anthropic s’envole de 34 % pour ses premiers pas au Nasdaq et frôle les 2 000 milliards de valorisation",
+"summary": "En fixant son prix d’introduction à 83 dollars avant de bondir de 34,3 % dès sa première cotation à 111,50 dollars, le créateur de Claude dépasse ce jeudi 19 no",
+"ok": [
+"business"
+]
+},
+{
+"source": "BFM Tech IA",
+"title": "Affaire Nvidia: témoignages contradictoires, accord secret avec la Chine et montage pour échapper aux impôts, les révélations se multiplient et la pression monte autour de Jensen Huang à quelques jours d'une nouvelle audition au Congrès américain",
+"summary": "Alors que Jensen Huang comparaîtra devant une nouvelle commission du Congrès américain, de nouvelles révélations autour de son entreprise et de la vente de puce",
+"ok": [
+"business",
+"regulation"
+]
+},
+{
+"source": "The Register Security",
+"title": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
+"summary": "SPONSORED FEATURE: When AI moves from recommending actions to taking them, observability data must also evolve",
+"ok": [
+"usages",
+"autres"
+]
+},
+{
+"source": "Presse-citron IA",
+"title": "Miss France 2027 : cette IA a déjà élu la grande gagnante",
+"summary": "Un cabinet spécialisé a passé au crible la popularité des 31 candidates grâce à une intelligence artificielle, et cinq d’entre elles se détachent nettement.",
+"ok": [
+"autres",
+"usages"
+]
+}
+]
+}

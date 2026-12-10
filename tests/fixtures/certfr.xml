@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>CERT-FR</title>
+<item><title>Multiples vulnérabilités dans Fortinet FortiOS (CVE-2026-1111)</title><link>https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-001/</link><pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate><description>Une vulnérabilité a été découverte dans FortiOS. Elle permet à un attaquant de provoquer une exécution de code à distance. Fortinet indique qu'elle est activement exploitée.</description></item>
+</channel></rss>
